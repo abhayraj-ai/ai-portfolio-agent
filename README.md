@@ -1,5 +1,7 @@
 # ai-portfolio-agent
 
+[![CI](https://github.com/abhayraj-ai/ai-portfolio-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/ai-portfolio-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-live-2ea44f.svg)](https://web-xi-roan-10.vercel.app)
+
 > **Live demo:** <https://ai-portfolio-agent.vercel.app> · **API:** <https://ai-portfolio-agent-api.vercel.app>
 >
 > Try it: <https://ai-portfolio-agent.vercel.app/torvalds>
@@ -102,3 +104,7 @@ All changes land via PRs against `main`. See [CONTRIBUTING.md](CONTRIBUTING.md) 
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE) — free for personal, educational, research, and other non-commercial use. **Commercial use requires a separate license.** Open an issue or contact the repository owner if you'd like to discuss a commercial arrangement.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
